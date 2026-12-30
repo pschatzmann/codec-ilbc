@@ -22,7 +22,7 @@ public:
     initEncode(&g_enc_inst, frameSize);
   }
   ~iLBCEncode(){
-    if (block!=nullptr) delete block;
+    if (block!=nullptr) delete[] block;
   }
 
   /// Number of decoded samples
@@ -68,7 +68,7 @@ public:
   }
 
   ~iLBCDecode(){
-    if (block!=nullptr) delete block;
+    if (block!=nullptr) delete[] block;
   }
 
   /// Number of decoded samples
